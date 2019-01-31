@@ -1,0 +1,5 @@
+ - [21/01](https://github.com/summer-job-2019-1-isi/LEAF/blob/master/Documentos/Semana3/O%20que%20ta%20tendo/O%20que%20ta%20tendo%2021_01%20.pdf)
+ - [22/01](https://github.com/summer-job-2019-1-isi/LEAF/blob/master/Documentos/Semana3/O%20que%20ta%20tendo/O%20que%20ta%20tendo%2022_01%20.pdf)
+ - [23/01](https://github.com/summer-job-2019-1-isi/LEAF/blob/master/Documentos/Semana3/O%20que%20ta%20tendo/O%20que%20ta%20tendo%2023_01%20.pdf)
+ - [24/01](https://github.com/summer-job-2019-1-isi/LEAF/blob/master/Documentos/Semana3/O%20que%20ta%20tendo/O%20que%20ta%20tendo%2024_01%20.pdf)
+ - [25/01](https://github.com/summer-job-2019-1-isi/LEAF/blob/master/Documentos/Semana3/O%20que%20ta%20tendo/O%20que%20ta%20tendo%2025_01%20.pdf)
