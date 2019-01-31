@@ -1,0 +1,3 @@
+ - [Filtragem de dados](https://github.com/summer-job-2019-1-isi/LEAF/blob/master/Documentos/Semana2/Pesquisas/Filtrar%20Dados.pdf)
+ - [Perguntas Kibon](https://github.com/summer-job-2019-1-isi/LEAF/blob/master/Documentos/Semana2/Pesquisas/Perguntas%20da%20Kibon.pdf)
+ - [Plataforma IoT](https://github.com/summer-job-2019-1-isi/LEAF/blob/master/Documentos/Semana2/Pesquisas/Plataforma%20p_%20Componentes%20de%20Dispositivos%20IoT.pdf)
