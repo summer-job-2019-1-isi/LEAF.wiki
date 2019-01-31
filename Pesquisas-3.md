@@ -1,0 +1,5 @@
+ - [Área/Espaço](https://github.com/summer-job-2019-1-isi/LEAF/blob/master/Documentos/Semana3/Pesquisas/%C3%81rea_Espa%C3%A7o.pdf)
+ - [Umidade](https://github.com/summer-job-2019-1-isi/LEAF/blob/master/Documentos/Semana3/Pesquisas/Umidade.pdf)
+ - [Temperatura](https://github.com/summer-job-2019-1-isi/LEAF/blob/master/Documentos/Semana3/Pesquisas/Temperatura.pdf)
+ - [Ruídos Eletromagnéticos](https://github.com/summer-job-2019-1-isi/LEAF/blob/master/Documentos/Semana3/Pesquisas/Ru%C3%ADdos%20Eletromagn%C3%A9ticos.pdf)
+ - [Protocolos](https://github.com/summer-job-2019-1-isi/LEAF/blob/master/Documentos/Semana3/Pesquisas/Protocolos%20de%20Comunica%C3%A7%C3%A3o%20.pdf)
