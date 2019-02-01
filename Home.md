@@ -23,7 +23,7 @@ O projeto LEAF foi criado durante o programa CESAR Summer Job, em parceria com o
 |-------------------|-----------------|
 | Adriano Gomes   | Mentor de Negócios  |
 | Ricardo Lins | Mentor Técnico  |
-| Yvana Alen Castro | Mentora de Design |
+| Yvana Alencastro | Mentora de Design |
 
 ## Sponsor
 | Nome              |
